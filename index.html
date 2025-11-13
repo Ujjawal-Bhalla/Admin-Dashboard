@@ -8,19 +8,21 @@
 </head>
 <body>
     <div id="sidebar">
-        <h4></h4>
-        <div>
-            <div class="menu"></div>
-            <div class="menu"></div>
-            <div class="menu"></div>
-            <div class="menu"></div>
-            <div class="menu"></div>
-            <div class="menu"></div>
+        <div><div class="menu" id="dashboard">
+            <img src="./images/sidebar/dashboard.svg"><span>Dashboard</span></div>
         </div>
         <div>
-            <div class="menu"></div>
-            <div class="menu"></div>
-            <div class="menu"></div>
+            <div class="menu"><img src="./images/sidebar/home.svg"><span>Home</span></div>
+            <div class="menu"><img src="./images/sidebar/profile.svg"><span>Profile</span></div>
+            <div class="menu"><img src="./images/sidebar/messages.svg"><span>Messages</span></div>
+            <div class="menu"><img src="./images/sidebar/history.svg"><span>History</span></div>
+            <div class="menu"><img src="./images/sidebar/tasks.svg"><span>Tasks</span></div>
+            <div class="menu"><img src="./images/sidebar/communities.svg"><span>Communities</span></div>
+        </div>
+        <div>
+            <div class="menu"><img src="./images/sidebar/settings.svg"><span>Settings</span></div>
+            <div class="menu"><img src="./images/sidebar/support.svg"><span>Support</span></div>
+            <div class="menu"><img src="./images/sidebar/privacy.svg"><span>Privacy</span></div>
         </div>
     </div>
     <div id="content">
@@ -29,10 +31,20 @@
         <div id="trending"></div>
     </div>
     <div id="header">
-        <div id="search"></div>
-        <div id="right"></div>
-        <div id="display"></div>
-        <div id="buttons"></div>
+        <div id="search">
+            <img src="./images/header/search.svg">
+            <input type="text" id="searchbar">
+        </div>
+        <div id="right">
+            <img src="images/header/notification.svg">
+            <img id="profile" src="./images/profile/profile.jpg">
+            <span>Ujjawal Bhalla</span>
+        </div>
+        <div id="display">
+            <img src="./images/profile/profile.jpg">
+            <div><p>Hi there!</p><span>Ujjawal Bhalla  (@Ujjawal)</span></div>
+        </div>
+        <div id="buttons"><button>New</button><button>Upload</button><button>Share</button></div>
     </div>
 </body>
 </html>
