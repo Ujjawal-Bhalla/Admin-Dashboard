@@ -125,4 +125,36 @@ body{
 }
 #content{
     background-color: gainsboro;
+    display:grid;
+    grid-template:1fr 1fr/75fr 25fr;
+    grid-template-areas:"cards announcement" "cards trending";
+    padding:20px;
 }
+#cards {
+  grid-area: cards;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  gap: 12px;
+}
+#cards > div {
+  flex: 1; /* <-- this makes the inner grid fill remaining vertical space */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  min-height: 0;
+}
+
+#cards > div > div {
+  border: 2px solid black;
+  border-left: 5px solid rgb(255, 209, 123);
+  border-radius: 5%;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+}
+
+#anouncement{grid-area:announcement;}
+#trending{grid-area:trending;}
